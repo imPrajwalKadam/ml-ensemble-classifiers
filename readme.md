@@ -62,3 +62,23 @@ Make sure the CSV datasets are in the root directory, then run any script:
 ```bash
 python ensemble_californiaHousing_boosting.py
 ```
+
+## Sample Results & Model Performance
+
+### Dataset Summary (Breast Cancer)
+* **Total Records:** 569 rows × 31 columns
+* **Feature Matrix (`X`):** `(569, 30)`
+* **Target Vector (`Y`):** `(569,)`
+* **Train / Test Split:** 455 training samples (80%) / 114 test samples (20%)
+
+### Random Forest Benchmark (`unsebal_breastCancer_randomforest.py`)
+* **Test Accuracy:** **95.61%** (`0.9561`)
+* **Confusion Matrix:**
+  ```text
+  [[40  3]
+   [ 2 69]]
+  ```
+  * **True Negatives (Class 0):** 40
+  * **True Positives (Class 1):** 69
+  * **False Positives:** 3
+  * **False Negatives:** 2
